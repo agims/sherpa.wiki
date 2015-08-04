@@ -1,3 +1,5 @@
-Welcome to the sherpa wiki!
+# Welcome to the Sherpa Wiki!
+The documentation is in progress but this is what we have so far.
 
-This will be developed more as we have time.
+* [[Basic Setup|basic-setup]]
+* [[Sass Files|sass-files]]
